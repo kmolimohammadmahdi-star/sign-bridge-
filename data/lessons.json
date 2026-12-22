@@ -1,0 +1,428 @@
+[
+  {
+    "id": "l-s1-1",
+    "stageId": "s1",
+    "order": 1,
+    "icon": "👋",
+    "title": { "fa": "زبان اشاره چیست؟", "en": "What is sign language?" },
+    "summary": { "fa": "یک زبان طبیعی و کامل، نه فقط مجموعه‌ای از حرکات دست.", "en": "A full natural language, not just hand gestures." },
+    "description": {
+      "fa": "زبان اشاره یک زبان دیداری با دستور زبان مخصوص خودش است. در ایران، جامعهٔ ناشنوایان از «زبان اشاره فارسی» استفاده می‌کند که مستقل از زبان گفتاری فارسی است و قواعد ترکیب، زمان و پرسش خاص خود را دارد. پس زبان اشاره را نباید «نشان‌گذاری کلمات» دانست؛ یک زبان مستقل است.",
+      "en": "Sign language is a visual language with its own grammar. In Iran, the Deaf community uses Persian Sign Language, which is independent of spoken Persian and has its own rules for combining signs, tense and questions. It is not a word-by-word code, it is a real language."
+    },
+    "howTo": {
+      "fa": "در این درس فقط آشنایی کلی کافی است؛ در درس‌های بعدی با اجزای یک اشاره و آداب گفتگو آشنا می‌شوید.",
+      "en": "For this lesson a general understanding is enough; next lessons cover sign components and communication etiquette."
+    },
+    "tips": {
+      "fa": "زبان‌های اشاره در دنیا همه یکسان نیستند؛ هر کشور معمولاً زبان اشاره خودش را دارد.",
+      "en": "Sign languages are not universal; each country usually has its own."
+    },
+    "example": {
+      "fa": "یک فرد ناشنوا می‌تواند با زبان اشاره دربارهٔ هر موضوعی — از شعر تا ریاضی — گفت‌وگو کند.",
+      "en": "A Deaf person can discuss anything, from poetry to math, using sign language."
+    }
+  },
+  {
+    "id": "l-s1-2",
+    "stageId": "s1",
+    "order": 2,
+    "icon": "🖐️",
+    "title": { "fa": "اجزای یک اشاره", "en": "Components of a sign" },
+    "summary": { "fa": "شکل دست، حرکت، موقعیت و حالت چهره با هم معنا می‌سازند.", "en": "Handshape, movement, location and facial expression build meaning." },
+    "description": {
+      "fa": "یک اشاره از چند جزء ساخته می‌شود: شکل دست (حالت انگشتان)، حرکت (مسیر و تغییر شکل)، موقعیت (محل اجرا نسبت به بدن و صورت) و حالت چهره (که نقش دستوری و احساسی دارد). تغییر هر جزء می‌تواند معنا را کاملاً عوض کند؛ پس فقط نگاه به شکل دست برای درک اشاره کافی نیست.",
+      "en": "A sign is built from several parts: handshape, movement, location (where it is performed relative to the body/face) and facial expression (which carries grammatical and emotional roles). Changing any part can completely change the meaning, so looking at the handshape alone is not enough."
+    },
+    "howTo": {
+      "fa": "هنگام مشاهدهٔ یک اشاره، به چهار جزء توجه کنید: چه شکلی، چه حرکتی، کجا، با چه حالت چهره‌ای.",
+      "en": "When watching a sign, notice four things: which shape, which movement, where, and with which facial expression."
+    },
+    "tips": {
+      "fa": "همین دلیل است که این برنامه فقط «وضعیت پایهٔ دست» را تشخیص می‌دهد و ادعای ترجمهٔ کامل ندارد.",
+      "en": "This is exactly why this app only recognizes basic hand poses and claims no full translation."
+    },
+    "example": {
+      "fa": "یک شکل دست ثابت که در کنار صورت آرام اجرا شود معنایی دارد و اگر با حرکت سریع و ابروی بالا اجرا شود، می‌تواند به پرسش تبدیل شود.",
+      "en": "The same handshape performed calmly near the face means one thing; with a quick movement and raised eyebrows it can become a question."
+    }
+  },
+  {
+    "id": "l-s1-3",
+    "stageId": "s1",
+    "order": 3,
+    "icon": "🤝",
+    "title": { "fa": "آداب گفتگو با افراد ناشنوا", "en": "Etiquette with Deaf people" },
+    "summary": { "fa": "تماس چشمی، دیدن دست‌ها و صبوری، پایهٔ ارتباط محترمانه است.", "en": "Eye contact, visible hands and patience are the base of respectful communication." },
+    "description": {
+      "fa": "برای ارتباط محترمانه با افراد ناشنوا: تماس چشمی را حفظ کنید، دست‌ها و صورت‌تان را بپوشانید و در مکان پرنور بایستید تا به‌راحتی دیده شوید، هنگام صحبت با ناشنوایی که لب‌خوانی می‌کند آرام و شفاف صحبت کنید و برای پایان گفتگو یا جلب توجه، تکان ملایم شانه یا روشن‌وخاموش کردن نور را به فریاد ترجیح دهید.",
+      "en": "For respectful communication: keep eye contact, do not cover your mouth or hands, stand in good light, speak clearly (not exaggerated) when the person lip-reads, and gently tap the shoulder or flicker the light to get attention instead of shouting."
+    },
+    "howTo": {
+      "fa": "قبل از شروع گفتگو مطمئن شوید مخاطب شما را می‌بیند؛ اگر نیاز به توجه دارید، محیط بصری را تغییر دهید نه صدا را.",
+      "en": "Before starting, make sure the person can see you; to get attention, change the visual environment, not the sound."
+    },
+    "tips": {
+      "fa": "نگاه کردن به صورت هنگام گفتگو بی‌ادبی نیست؛ برعکس، نشانهٔ احترام و توجه است.",
+      "en": "Looking at the face while talking is not rude; it is a sign of respect and attention."
+    },
+    "example": {
+      "fa": "در گروه، اگر یک نفر ناشنوا هست، فقط وقتی همهٔ اعضا با چهرهٔ او روبرو هستند صحبت کنید.",
+      "en": "In a group, if one person is Deaf, speak only when everyone faces them."
+    }
+  },
+  {
+    "id": "l-s1-4",
+    "stageId": "s1",
+    "order": 4,
+    "icon": "🪟",
+    "title": { "fa": "فضای اشاره و وضوح", "en": "Signing space and clarity" },
+    "summary": { "fa": "اشاره‌ها در محدودهٔ جلوی بدن و صورت اجرا می‌شوند.", "en": "Signs are performed in the space in front of the body and face." },
+    "description": {
+      "fa": "«فضای اشاره» محدودهٔ مشخصی جلوی بدن است، از بالای سر تا کمر و بین دو شانه، که اشاره‌ها در آن اجرا می‌شوند. اجرای اشاره در این محدوده باعث وضوح و خوانایی می‌شود؛ اجرای خیلی پایین یا خیلی پراکنده، خواندن اشاره را برای مخاطب سخت می‌کند.",
+      "en": "The signing space is a defined area in front of the body, from above the head to the waist and between the shoulders, where signs are performed. Keeping signs inside this space makes them clear and readable; signing too low or scattered makes it hard to read."
+    },
+    "howTo": {
+      "fa": "آرنج‌ها را کمی از بدن جدا نگه دارید تا دست‌ها در مرکز دید قرار بگیرند.",
+      "en": "Keep the elbows slightly away from the body so the hands stay in the center of view."
+    },
+    "tips": {
+      "fa": "در دوربین هم همین فضا مهم است: دست را نزدیک مرکز کادر بگیرید.",
+      "en": "The same space matters for the camera: keep the hand near the center of the frame."
+    },
+    "example": {
+      "fa": "مکان‌ها و افراد در گفتگو با اشاره به نقاط مختلف همین فضا «نشانه‌گذاری» می‌شوند.",
+      "en": "Places and people are indexed by pointing to different spots in this space during conversation."
+    }
+  },
+
+  {
+    "id": "l-p-fist",
+    "stageId": "s2",
+    "order": 1,
+    "icon": "✊",
+    "poseId": "pose-fist",
+    "media": { "img": "assets/images/poses/pose-fist.svg" },
+    "title": { "fa": "مشت بسته", "en": "Closed fist" },
+    "summary": { "fa": "همهٔ انگشتان خمیده و بسته؛ شست روی انگشتان.", "en": "All fingers curled; thumb resting on them." },
+    "description": {
+      "fa": "در وضعیت مشت بسته، هر چهار انگشت به‌سمت کف دست خم می‌شوند و شست روی انگشتان می‌نشیند. این یک وضعیت پایه است که در بسیاری از اشاره‌ها به‌عنوان شروع یا پایان حرکت استفاده می‌شود.",
+      "en": "In the closed-fist pose, all four fingers curl toward the palm and the thumb rests on them. It is a base pose used as the start or end of many signs."
+    },
+    "howTo": {
+      "fa": "انگشتان را یکی‌یکی از اشاره تا کوچک داخل کف دست ببندید و شست را روی آن‌ها قرار دهید؛ کف دست رو به دوربین باشد.",
+      "en": "Curl the fingers one by one into the palm, place the thumb over them, palm facing the camera."
+    },
+    "tips": {
+      "fa": "برای تشخیص درست، مطمئن شوید شست هم دیده می‌شود و مشت کاملاً بسته است.",
+      "en": "For correct recognition, make sure the thumb is visible and the fist is fully closed."
+    },
+    "example": {
+      "fa": "این وضعیت را جلوی دوربین بگیرید تا برچسب «مشت بسته» با درصد اطمینان نمایش داده شود.",
+      "en": "Show this pose to the camera and the label 'fist' with its confidence appears."
+    }
+  },
+  {
+    "id": "l-p-open",
+    "stageId": "s2",
+    "order": 2,
+    "icon": "🖐️",
+    "poseId": "pose-open",
+    "media": { "img": "assets/images/poses/pose-open.svg" },
+    "title": { "fa": "دست باز (پنج انگشت)", "en": "Open hand (five fingers)" },
+    "summary": { "fa": "هر پنج انگشت باز و کشیده، کف دست رو به دوربین.", "en": "All five fingers extended, palm facing the camera." },
+    "description": {
+      "fa": "دست باز یعنی هر پنج انگشت بدون خمش کشیده باشند و انگشتان از هم کمی فاصله داشته باشند. این وضعیت پایه‌ای‌ترین شکل برای سنجش سلامت تشخیص در دوربین است.",
+      "en": "Open hand means all five fingers extended without bending, slightly spread. It is the simplest pose to check that recognition works well."
+    },
+    "howTo": {
+      "fa": "کف دست را رو به دوربین کنید، انگشتان را باز و کمی از هم جدا نگه دارید.",
+      "en": "Face the palm to the camera, extend and slightly spread the fingers."
+    },
+    "tips": {
+      "fa": "اگر انگشتان روی هم بیفتند ممکن است فقط ۴ انگشت تشخیص داده شود.",
+      "en": "If fingers overlap, only four may be detected."
+    },
+    "example": {
+      "fa": "دست باز را جلوی دوربین بگیرید؛ باید برچسب «دست باز» با اطمینان بالا ظاهر شود.",
+      "en": "Show the open hand; the 'open hand' label with high confidence should appear."
+    }
+  },
+  {
+    "id": "l-p-point",
+    "stageId": "s2",
+    "order": 3,
+    "icon": "☝️",
+    "poseId": "pose-point",
+    "media": { "img": "assets/images/poses/pose-point.svg" },
+    "title": { "fa": "اشاره با انگشت", "en": "Pointing" },
+    "summary": { "fa": "تنها انگشت اشاره کشیده، بقیه بسته.", "en": "Only the index finger extended, the rest closed." },
+    "description": {
+      "fa": "در وضعیت اشاره، فقط انگشت اشاره کشیده است و بقیهٔ انگشتان داخل کف دست بسته‌اند. این وضعیت در زبان‌های اشاره برای «نشانه‌گذاری» افراد، مکان‌ها و جهت‌ها کاربرد فراوان دارد.",
+      "en": "In the pointing pose only the index finger is extended while the others stay closed. In sign languages this pose is widely used to index people, places and directions."
+    },
+    "howTo": {
+      "fa": "سه انگشت میانی، حلقه و کوچک را ببندید و شست را روی آن‌ها بگذارید؛ فقط اشاره کشیده بماند.",
+      "en": "Close middle, ring and pinky, rest the thumb over them; keep only the index extended."
+    },
+    "tips": {
+      "fa": "اگر شست هم باز بماند، شکل دست عوض می‌شود و ممکن است تشخیص نادقیق شود.",
+      "en": "If the thumb stays open the handshape changes and recognition may be inaccurate."
+    },
+    "example": {
+      "fa": "برای نشان دادن «خودم»، با این وضعیت به سینهٔ خود اشاره می‌شود.",
+      "en": "To sign 'me', you point to your chest with this pose."
+    }
+  },
+  {
+    "id": "l-p-victory",
+    "stageId": "s2",
+    "order": 4,
+    "icon": "✌️",
+    "poseId": "pose-victory",
+    "media": { "img": "assets/images/poses/pose-victory.svg" },
+    "title": { "fa": "دو انگشت", "en": "Two fingers" },
+    "summary": { "fa": "انگشت اشاره و میانی کشیده، به شکل V.", "en": "Index and middle extended, forming a V." },
+    "description": {
+      "fa": "در وضعیت دو انگشت، اشاره و میانی کشیده و از هم باز هستند و بقیهٔ انگشتان بسته‌اند. این شکل پایه برای برخی اعداد و حروف الفبای دستی است.",
+      "en": "In the two-finger pose, index and middle are extended and slightly spread while the others stay closed. This shape is a base for some numbers and manual-alphabet letters."
+    },
+    "howTo": {
+      "fa": "دو انگشت را مثل نماد V باز کنید و سه انگشت دیگر را ببندید.",
+      "en": "Open the two fingers like a V and close the other three."
+    },
+    "tips": {
+      "fa": "انگشتان را بیش از حد از هم باز نکنید؛ فاصلهٔ کم کافی است.",
+      "en": "Do not spread the fingers too much; a small gap is enough."
+    },
+    "example": {
+      "fa": "این شکل در شمارش دستی عدد دو را یادآوری می‌کند.",
+      "en": "This shape resembles the number two in finger counting."
+    }
+  },
+  {
+    "id": "l-p-three",
+    "stageId": "s2",
+    "order": 5,
+    "icon": "🖖",
+    "poseId": "pose-three",
+    "media": { "img": "assets/images/poses/pose-three.svg" },
+    "title": { "fa": "سه انگشت", "en": "Three fingers" },
+    "summary": { "fa": "اشاره، میانی و حلقه کشیده؛ شست و کوچک بسته.", "en": "Index, middle and ring extended; thumb and pinky closed." },
+    "description": {
+      "fa": "در وضعیت سه انگشت، اشاره، میانی و حلقه کشیده هستند و شست و انگشت کوچک بسته‌اند. این وضعیت برای تمرین کنترل دقیق انگشتان عالی است.",
+      "en": "In the three-finger pose, index, middle and ring are extended while thumb and pinky stay closed. It is a great exercise for precise finger control."
+    },
+    "howTo": {
+      "fa": "سه انگشت میانی را باز نگه دارید و شست و کوچک را محکم ببندید.",
+      "en": "Keep the three middle fingers open and firmly close the thumb and pinky."
+    },
+    "tips": {
+      "fa": "انگشت کوچک اغلب ناخواسته باز می‌ماند؛ به آن دقت کنید.",
+      "en": "The pinky often stays open unintentionally; pay attention to it."
+    },
+    "example": {
+      "fa": "این وضعیت را جلوی دوربین بگیرید و ببینید تشخیص چه برچسبی می‌دهد.",
+      "en": "Show this pose to the camera and see which label is recognized."
+    }
+  },
+  {
+    "id": "l-p-four",
+    "stageId": "s2",
+    "order": 6,
+    "icon": "🖐",
+    "poseId": "pose-four",
+    "media": { "img": "assets/images/poses/pose-four.svg" },
+    "title": { "fa": "چهار انگشت", "en": "Four fingers" },
+    "summary": { "fa": "چهار انگشت کشیده، شست داخل کف دست.", "en": "Four fingers extended, thumb tucked in." },
+    "description": {
+      "fa": "در وضعیت چهار انگشت، چهار انگشت کشیده و کنار هم هستند و شست داخل کف دست خم شده است. تفاوت این وضعیت با «دست باز» فقط در جای شست است؛ همین دقت، بخش مهمی از آموزش شکل دست است.",
+      "en": "In the four-finger pose the four fingers are extended together while the thumb is tucked into the palm. The only difference from the open hand is the thumb position — exactly the kind of precision handshape training needs."
+    },
+    "howTo": {
+      "fa": "شست را زیر انگشتان یا داخل کف دست بگذارید و چهار انگشت را صاف نگه دارید.",
+      "en": "Tuck the thumb under the fingers or into the palm and keep the four fingers straight."
+    },
+    "tips": {
+      "fa": "شست پنهان‌شده باید واقعاً دیده نشود؛ وگرنه تشخیص «دست باز» می‌دهد.",
+      "en": "The tucked thumb must truly be hidden, otherwise it is recognized as an open hand."
+    },
+    "example": {
+      "fa": "تفاوت میان «دست باز» و «چهار انگشت» را جلوی دوربین تمرین کنید.",
+      "en": "Practice the difference between open hand and four fingers in front of the camera."
+    }
+  },
+  {
+    "id": "l-p-thumbsup",
+    "stageId": "s2",
+    "order": 7,
+    "icon": "👍",
+    "poseId": "pose-thumbsup",
+    "media": { "img": "assets/images/poses/pose-thumbsup.svg" },
+    "title": { "fa": "شست بالا (پسندیدن)", "en": "Thumbs up (approval)" },
+    "summary": { "fa": "مشت بسته با شست کشیده رو به بالا.", "en": "Closed fist with the thumb extended upward." },
+    "description": {
+      "fa": "در وضعیت شست بالا، انگشتان بسته‌اند و شست به‌سمت بالا کشیده شده است. این وضعیت در فرهنگ‌های مختلف معمولاً «پسندیدن» یا «عالی» را می‌رساند و در شمارش دستی هم عدد یک را یادآوری می‌کند.",
+      "en": "In the thumbs-up pose the fingers are closed and the thumb points upward. Across cultures it usually means approval or 'great' and also resembles the number one in finger counting."
+    },
+    "howTo": {
+      "fa": "مشت بسته بسازید و شست را صاف رو به بالا نگه دارید؛ جهت شست برای تشخیص مهم است.",
+      "en": "Make a fist and keep the thumb straight up; the thumb direction matters for recognition."
+    },
+    "tips": {
+      "fa": "شست باید واقعاً رو به بالا باشد؛ شست افقی تشخیص داده نمی‌شود.",
+      "en": "The thumb must clearly point up; a sideways thumb is not recognized."
+    },
+    "example": {
+      "fa": "این وضعیت را کمی بالاتر از سطح دوربین بگیرید تا جهت شست واضح باشد.",
+      "en": "Hold this pose slightly above camera level so the thumb direction is clear."
+    }
+  },
+
+  {
+    "id": "l-s3-1",
+    "stageId": "s3",
+    "order": 1,
+    "icon": "🔤",
+    "title": { "fa": "اشاره‌نویسی چیست؟", "en": "What is the manual alphabet?" },
+    "summary": { "fa": "الفبای دستی فارسی، معروف به اشاره‌نویسی جبار باغچه‌بان.", "en": "The Persian manual alphabet, known as Baghcheban's cued alphabet." },
+    "description": {
+      "fa": "الفبای دستی، مجموعه‌ای از شکل‌های دست برای نمایش حروف الفبای نوشتاری است. در ایران این سیستم با نام «اشاره‌نویسی» شناخته می‌شود که توسط جبار باغچه‌بان، آموزگار و بنیان‌گذار آموزش ناشنوایان ایران، ابداع شد. اشاره‌نویسی حروف فارسی را با شکل دست و نشانه‌های کنار صورت نمایان می‌کند.",
+      "en": "A manual alphabet is a set of handshapes representing written letters. In Iran this system is known as 'Eshareh-nevisi' (cued speech), invented by Jabbar Baghcheban, the pioneer of Deaf education in Iran. It represents Persian letters with handshapes near the face."
+    },
+    "howTo": {
+      "fa": "اشاره‌نویسی با درس‌های این برنامه کاملاً آموزش داده نمی‌شود؛ برای یادگیری درست به منابع معتبر و مربیان آشنا با روش باغچه‌بان مراجعه کنید.",
+      "en": "This app does not fully teach cued speech; for correct learning use reliable sources and instructors familiar with the Baghcheban method."
+    },
+    "tips": {
+      "fa": "الفبای دستی بخشی از زبان اشاره است، نه کل آن.",
+      "en": "The manual alphabet is part of sign language, not the whole of it."
+    },
+    "example": {
+      "fa": "برای گفتن نام یک شهر که نشانهٔ ثابت ندارد، آن را با الفبای دستی هجی می‌کنند.",
+      "en": "To say the name of a city with no fixed sign, it is spelled with the manual alphabet."
+    }
+  },
+  {
+    "id": "l-s3-2",
+    "stageId": "s3",
+    "order": 2,
+    "icon": "🧩",
+    "title": { "fa": "چرا الفبای دستی؟", "en": "Why a manual alphabet?" },
+    "summary": { "fa": "برای اسم‌ها، واژه‌های فنی و کلمه‌هایی که نشانهٔ ثابت ندارند.", "en": "For names, technical words and words without a fixed sign." },
+    "description": {
+      "fa": "زبان اشاره برای هر مفهوم نشانهٔ ثابت ندارد؛ برای نام اشخاص، نام‌های جغرافیایی و واژه‌های تخصصی جدید از الفبای دستی برای هجی کردن استفاده می‌شود. همچنین وقتی نشانهٔ یک کلمه فراموش شود، هجی کردن راه ارتباطی سریعی است.",
+      "en": "Sign language does not have a fixed sign for every concept; for personal names, place names and new technical terms the manual alphabet is used to spell them. It is also a quick fallback when a sign is forgotten."
+    },
+    "howTo": {
+      "fa": "اول نشانهٔ ثابت را بیاموزید؛ اگر نشانه‌ای وجود نداشت، واژه را هجی کنید.",
+      "en": "Learn the fixed sign first; if none exists, spell the word."
+    },
+    "tips": {
+      "fa": "هجی کردن طولانی در گفتگو خسته‌کننده است؛ اولویت با یادگیری نشانه‌های اصلی است.",
+      "en": "Long spelling is tiring in conversation; learning core signs comes first."
+    },
+    "example": {
+      "fa": "نام «تبریز» اگر نشانهٔ مشترک نداشته باشد، با حروف الفبای دستی هجی می‌شود.",
+      "en": "The name 'Tabriz', if it has no shared sign, is spelled with the manual alphabet."
+    }
+  },
+  {
+    "id": "l-s3-3",
+    "stageId": "s3",
+    "order": 3,
+    "icon": "📚",
+    "needsExpert": true,
+    "title": { "fa": "آموزش حروف الفبای دستی", "en": "Learning the alphabet letters" },
+    "summary": { "fa": "آموزش شکل دستِ هر حرف — نیازمند محتوای کارشناس.", "en": "Letter-by-letter handshapes — needs expert content." },
+    "description": {
+      "fa": "آموزش دقیق شکل دست هر حرف از الفبای دستی فارسی نیازمند تصاویر و ویدئوهای استاندارد و بازبینی کارشناسان ناشنوا است. این برنامه عمداً محتوای ساختگی برای حروف قرار نداده است؛ تا زمانی که محتوای معتبر فراهم شود، این درس به‌عنوان جایگاه درس نمایش داده می‌شود. برای یادگیری درست به کتاب‌ها و ویدئوهای مرجع اشاره‌نویسی و آموزشگاه‌های ناشنوایان مراجعه کنید.",
+      "en": "Accurate teaching of each Persian manual-alphabet handshape requires standard images/videos reviewed by Deaf experts. This app deliberately provides no made-up letter content; until reliable material is available, this lesson stands as a placeholder. For correct learning, refer to reference books and videos of cued speech and Deaf education centers."
+    },
+    "howTo": {
+      "fa": "از منابع معتبر تصویری، شکل دست هر حرف را تمرین و زیر نظر مربی اصلاح کنید.",
+      "en": "Practice each letter's handshape from reliable visual sources and correct it under an instructor."
+    },
+    "tips": {
+      "fa": "عدم ارائهٔ محتوای ساختگی، بخشی از تعهد صداقت این پروژه است.",
+      "en": "Providing no fabricated content is part of this project's honesty commitment."
+    },
+    "example": {
+      "fa": "وقتی محتوای کارشناس‌تأییدشده آماده شود، تصویر و ویدئوی هر حرف همین‌جا قرار می‌گیرد.",
+      "en": "When expert-approved content is ready, each letter's image and video will appear here."
+    }
+  },
+
+  {
+    "id": "l-s4-1",
+    "stageId": "s4",
+    "order": 1,
+    "icon": "🎥",
+    "title": { "fa": "راه‌اندازی دوربین", "en": "Setting up the camera" },
+    "summary": { "fa": "مجوز دوربین، انتخاب دوربین جلو یا عقب و نمای آینه‌ای.", "en": "Camera permission, front/back choice and mirror view." },
+    "description": {
+      "fa": "برای استفاده از تشخیص هوشمند، مرورگر یا اپ اندروید باید مجوز دوربین را بدهد. در صفحهٔ تنظیمات می‌توانید دوربین جلو (سلفی) یا عقب (محیط) را انتخاب کنید و نمایش آینه‌ای را روشن یا خاموش کنید. اگر مجوز رد شود، برنامه پیام راهنمای رفع آن نمایش می‌دهد و هیچ نتیجهٔ ساختگی نشان نمی‌دهد.",
+      "en": "To use smart recognition, the browser or Android app must grant camera permission. In Settings you can pick the front (selfie) or back camera and toggle the mirror view. If permission is denied, the app shows guidance and never shows fake results."
+    },
+    "howTo": {
+      "fa": "به بخش «تشخیص» بروید، دکمهٔ شروع را بزنید و در پنجرهٔ مجوز، «اجازه دادن» را انتخاب کنید.",
+      "en": "Go to Detect, press Start and choose Allow in the permission dialog."
+    },
+    "tips": {
+      "fa": "اگر پنجرهٔ مجوز را اشتباهی رد کردید، از تنظیمات مرورگر دوباره اجازه بدهید.",
+      "en": "If you denied the dialog by mistake, re-allow it in browser settings."
+    },
+    "example": {
+      "fa": "در اپ اندرویدی، مجوز دوربین هنگام اولین اجرای بخش تشخیص پرسیده می‌شود.",
+      "en": "In the Android app, camera permission is asked the first time you open Detect."
+    }
+  },
+  {
+    "id": "l-s4-2",
+    "stageId": "s4",
+    "order": 2,
+    "icon": "💡",
+    "title": { "fa": "شرایط نور و فاصله", "en": "Light and distance" },
+    "summary": { "fa": "نور کافی، پس‌زمینهٔ ساده و فاصلهٔ ۳۰ تا ۶۰ سانتی‌متر.", "en": "Good light, plain background, 30–60 cm distance." },
+    "description": {
+      "fa": "کیفیت تشخیص به‌شدت به شرایط تصویر وابسته است: نور یکنواخت و کافی، پس‌زمینهٔ ساده و بدون شلوغی، دست در فاصلهٔ حدود ۳۰ تا ۶۰ سانتی‌متری دوربین و قرار گرفتن کل انگشتان داخل کادر. در نور کم یا با پس‌زمینهٔ شلوغ، ممکن است تشخیص مطمئنی انجام نشود؛ در آن صورت برنامه صادقانه می‌گوید «وضعیت مشخص نیست».",
+      "en": "Recognition quality strongly depends on the image: even lighting, a plain background, the hand about 30–60 cm from the camera and all fingers inside the frame. In low light or a busy background recognition may be uncertain; then the app honestly reports 'pose unclear'."
+    },
+    "howTo": {
+      "fa": "رو به منبع نور بایستید (پشت‌به‌نور نایستید) و دست را نزدیک مرکز کادر بگیرید.",
+      "en": "Face the light source (do not stand backlit) and keep the hand near the frame center."
+    },
+    "tips": {
+      "fa": "اگر تشخیص لرزش دارد، دست را چند ثانیه ثابت نگه دارید.",
+      "en": "If recognition flickers, hold the hand steady for a few seconds."
+    },
+    "example": {
+      "fa": "همان وضعیت دست در نور خوب ممکن است با اطمینان ۹۵٪ و در نور کم با «نامطمئن» تشخیص داده شود.",
+      "en": "The same pose can reach 95% confidence in good light but report 'unclear' in poor light."
+    }
+  },
+  {
+    "id": "l-s4-3",
+    "stageId": "s4",
+    "order": 3,
+    "icon": "🕘",
+    "title": { "fa": "ثبت و مرور تشخیص‌ها", "en": "Logging and reviewing detections" },
+    "summary": { "fa": "هر تشخیص پایدار در تاریخچهٔ حساب شما ثبت می‌شود.", "en": "Every stable detection is logged in your account history." },
+    "description": {
+      "fa": "وقتی یک وضعیت دست چند فریم پیاپی با اطمینان کافی تشخیص داده شود، در بخش «نتیجه» برچسب و درصد اطمینان نمایش داده می‌شود و به‌عنوان یک رکورد در تاریخچهٔ حساب کاربری ثبت می‌گردد. می‌توانید در بخش تاریخچه، تشخیص‌ها را ببینید، تک‌تک را حذف کنید یا کل بخش را پاک کنید.",
+      "en": "When a hand pose is recognized for several consecutive frames with enough confidence, its label and confidence appear in the result area and a record is added to your account history. In History you can review detections, delete single records or clear the whole section."
+    },
+    "howTo": {
+      "fa": "پس از هر جلسهٔ تمرین، به «تاریخچه ← تشخیص‌ها» بروید و پیشرفت خود را ببینید.",
+      "en": "After each practice session, open History → Detections to review your progress."
+    },
+    "tips": {
+      "fa": "دکمهٔ «پاک کردن نتیجه» فقط نمایشگر را پاک می‌کند، سوابق را حذف نمی‌کند.",
+      "en": "The 'Clear result' button only clears the display; it does not delete history."
+    },
+    "example": {
+      "fa": "اگر امروز پنج حرکت را تشخیص داده باشید، پنج رکورد با زمان و درصد اطمینان در تاریخچه است.",
+      "en": "If you recognized five poses today, five records with time and confidence exist in history."
+    }
+  }
+]

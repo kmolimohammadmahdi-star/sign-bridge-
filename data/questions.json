@@ -1,0 +1,429 @@
+[
+  {
+    "id": "q-s1-1",
+    "stageId": "s1",
+    "number": 1,
+    "lessonId": "l-s1-1",
+    "topic": { "fa": "ماهیت زبان اشاره", "en": "Nature of sign language" },
+    "text": { "fa": "کدام عبارت دربارهٔ زبان اشاره درست است؟", "en": "Which statement about sign language is correct?" },
+    "options": [
+      { "text": { "fa": "یک زبان طبیعی و کامل با دستور زبان خاص خود است.", "en": "It is a full natural language with its own grammar." } },
+      { "text": { "fa": "فقط مجموعه‌ای از حرکات دست بدون قاعده است.", "en": "It is just an unstructured set of hand gestures." } },
+      { "text": { "fa": "در همهٔ کشورهای دنیا یکسان است.", "en": "It is identical in all countries." } },
+      { "text": { "fa": "جایگزین نوشتن برای افراد ناشنوا است.", "en": "It is a substitute for writing for Deaf people." } }
+    ],
+    "correctIndex": 0,
+    "help": {
+      "concept": { "fa": "زبان اشاره زبان طبیعی و مستقل است، نه مجموعه‌ای بی‌قاعده از حرکات.", "en": "Sign language is a natural, independent language, not an unstructured set of gestures." },
+      "tip": { "fa": "زبان‌های اشاره بین‌المللی یکسان نیستند؛ هر جامعهٔ ناشنوا زبان خودش را دارد.", "en": "Sign languages are not universal; each Deaf community has its own." },
+      "whatToLearn": { "fa": "باید بدانید زبان اشاره دستور زبان و قواعد ترکیب دارد و مستقل از زبان گفتاری است.", "en": "You should know that sign language has grammar and composition rules and is independent of spoken language." }
+    }
+  },
+  {
+    "id": "q-s1-2",
+    "stageId": "s1",
+    "number": 2,
+    "lessonId": "l-s1-2",
+    "topic": { "fa": "اجزای یک اشاره", "en": "Components of a sign" },
+    "text": { "fa": "کدام عوامل در انتقال پیام یک اشاره نقش دارند؟", "en": "Which factors carry the meaning of a sign?" },
+    "options": [
+      { "text": { "fa": "فقط شکل دست.", "en": "Handshape only." } },
+      { "text": { "fa": "شکل دست و حرکت.", "en": "Handshape and movement." } },
+      { "text": { "fa": "شکل دست، حرکت، موقعیت و حالت چهره.", "en": "Handshape, movement, location and facial expression." } },
+      { "text": { "fa": "فقط حالت چهره.", "en": "Facial expression only." } }
+    ],
+    "correctIndex": 2,
+    "help": {
+      "concept": { "fa": "یک اشاره از چهار جزء اصلی ساخته می‌شود و تغییر هر جزء معنا را عوض می‌کند.", "en": "A sign is built from four main components; changing any of them changes the meaning." },
+      "tip": { "fa": "حالت چهره در زبان اشاره نقش دستوری دارد، مثل اینتونیشن در گفتار.", "en": "Facial expression has a grammatical role in sign language, like intonation in speech." },
+      "whatToLearn": { "fa": "باید چهار جزء اشاره (شکل، حرکت، موقعیت، چهره) را بشناسید و بدانید شکل دست به‌تنهایی کافی نیست.", "en": "Learn the four components (shape, movement, location, face) and know that handshape alone is not enough." }
+    }
+  },
+  {
+    "id": "q-s1-3",
+    "stageId": "s1",
+    "number": 3,
+    "lessonId": "l-s1-4",
+    "topic": { "fa": "فضای اشاره", "en": "Signing space" },
+    "text": { "fa": "برای وضوح بیشتر، اشاره‌ها در کدام محدوده اجرا می‌شوند؟", "en": "Where should signs be performed for maximum clarity?" },
+    "options": [
+      { "text": { "fa": "در سطح پاها تا زانو.", "en": "From the legs to the knees." } },
+      { "text": { "fa": "در محدودهٔ جلوی بدن و صورت (فضای اشاره).", "en": "In the space in front of the body and face (signing space)." } },
+      { "text": { "fa": "هر جا که راحت‌تر است، حتی پشت سر.", "en": "Anywhere comfortable, even behind the head." } },
+      { "text": { "fa": "فقط بالای سر.", "en": "Only above the head." } }
+    ],
+    "correctIndex": 1,
+    "help": {
+      "concept": { "fa": "فضای اشاره، محدودهٔ استاندارد اجرای اشاره‌ها جلوی بدن است.", "en": "The signing space is the standard area in front of the body where signs are performed." },
+      "tip": { "fa": "اجرای اشاره درون این محدوده خوانایی و وضوح را تضمین می‌کند.", "en": "Keeping signs inside this area guarantees readability and clarity." },
+      "whatToLearn": { "fa": "باید محدودهٔ فضای اشاره را بشناسید و در دوربین هم دست را در مرکز کادر بگیرید.", "en": "Know the signing-space boundaries and keep the hand near the camera frame center too." }
+    }
+  },
+  {
+    "id": "q-s1-4",
+    "stageId": "s1",
+    "number": 4,
+    "lessonId": "l-s1-3",
+    "topic": { "fa": "آداب ارتباط", "en": "Communication etiquette" },
+    "text": { "fa": "هنگام گفتگو با یک فرد ناشنوا، کدام رفتار مناسب‌تر است؟", "en": "Which behavior is appropriate when talking with a Deaf person?" },
+    "options": [
+      { "text": { "fa": "حفظ تماس چشمی و دیدن دست‌ها و صورت.", "en": "Keep eye contact and keep hands and face visible." } },
+      { "text": { "fa": "صحبت از پشت سر فرد تا متوجه نشود.", "en": "Talking from behind so they do not notice." } },
+      { "text": { "fa": "پوشاندن دهان هنگام صحبت.", "en": "Covering the mouth while speaking." } },
+      { "text": { "fa": "فریاد زدن تا صدای بلندتر شنیده شود.", "en": "Shouting so the voice is louder." } }
+    ],
+    "correctIndex": 0,
+    "help": {
+      "concept": { "fa": "ارتباط با ناشنوایان دیداری است؛ چیزی که دیده می‌شود پیام است.", "en": "Communication with Deaf people is visual; what is seen is the message." },
+      "tip": { "fa": "فریاد زدن کمکی نمی‌کند؛ وضوح بصری مهم است نه بلندی صدا.", "en": "Shouting does not help; visual clarity matters, not volume." },
+      "whatToLearn": { "fa": "باید آداب دیداری ارتباط (تماس چشمی، دست‌های باز، نور کافی) را به‌کار ببرید.", "en": "Apply the visual etiquette: eye contact, visible hands and good lighting." }
+    }
+  },
+  {
+    "id": "q-s1-5",
+    "stageId": "s1",
+    "number": 5,
+    "lessonId": "l-s1-3",
+    "topic": { "fa": "نقش حالت چهره", "en": "Role of facial expression" },
+    "text": { "fa": "اگر هنگام گفتگو سرمان را پایین بیندازیم، چه اتفاقی می‌افتد؟", "en": "What happens if we lower our head during a signed conversation?" },
+    "options": [
+      { "text": { "fa": "هیچ اتفاقی نمی‌افتد؛ فقط صدا مهم است.", "en": "Nothing; only sound matters." } },
+      { "text": { "fa": "ارتباط بهتر می‌شود چون تمرکز بیشتر است.", "en": "Communication improves because focus increases." } },
+      { "text": { "fa": "ارتباط مختل می‌شود چون حالت چهره و لب‌خوانی دیده نمی‌شود.", "en": "Communication breaks down because facial expression and lip-reading are hidden." } },
+      { "text": { "fa": "فقط حرکت دست مهم است و بقیه بی‌اثر است.", "en": "Only hand movement matters; nothing else has an effect." } }
+    ],
+    "correctIndex": 2,
+    "help": {
+      "concept": { "fa": "حالت چهره بخشی از دستور زبان اشاره است؛ پنهان‌کردن آن یعنی حذف بخشی از پیام.", "en": "Facial expression is part of sign grammar; hiding it removes part of the message." },
+      "tip": { "fa": "هنگام پرسیدن سؤال، ابروها را بالا می‌دهند؛ بدون دیدن صورت، پرسش فهمیده نمی‌شود.", "en": "Questions are marked with raised eyebrows; without seeing the face the question is lost." },
+      "whatToLearn": { "fa": "باید بدانید صورت و لب‌خوانی بخشی از پیام هستند و باید همیشه دیده شوند.", "en": "Know that the face and lip-reading carry part of the message and must stay visible." }
+    }
+  },
+  {
+    "id": "q-s1-6",
+    "stageId": "s1",
+    "number": 6,
+    "lessonId": "l-s1-1",
+    "topic": { "fa": "تنوع زبان‌های اشاره", "en": "Diversity of sign languages" },
+    "text": { "fa": "آیا زبان‌های اشاره در دنیا همه یکسان هستند؟", "en": "Are all sign languages in the world the same?" },
+    "options": [
+      { "text": { "fa": "بله، یک زبان جهانی وجود دارد.", "en": "Yes, one universal sign language exists." } },
+      { "text": { "fa": "خیر؛ هر جامعهٔ ناشنوا معمولاً زبان اشاره خودش را دارد.", "en": "No; each Deaf community usually has its own sign language." } },
+      { "text": { "fa": "همه با زبان انگلیسی یکسان‌اند.", "en": "They are all identical to English." } },
+      { "text": { "fa": "زبان اشاره فقط در ایران وجود دارد.", "en": "Sign language exists only in Iran." } }
+    ],
+    "correctIndex": 1,
+    "help": {
+      "concept": { "fa": "زبان‌های اشاره طبیعی و مستقل‌اند و به گفتار محلی وابسته نیستند ولی یکتا هم نیستند.", "en": "Sign languages are natural and independent; they are not tied to local speech and are not universal either." },
+      "tip": { "fa": "در ایران زبان اشاره فارسی استفاده می‌شود که مخصوص جامعهٔ ناشنوایان ایران است.", "en": "In Iran, Persian Sign Language is used, belonging to the Iranian Deaf community." },
+      "whatToLearn": { "fa": "باید بدانید هر کشور/جامعه زبان اشاره خودش را دارد و این برنامه برای آموزش زبان اشاره فارسی طراحی شده است.", "en": "Know that each country/community has its own sign language and this app targets Persian Sign Language education." }
+    }
+  },
+
+  {
+    "id": "q-s2-1",
+    "stageId": "s2",
+    "number": 1,
+    "lessonId": "l-p-fist",
+    "topic": { "fa": "شناخت وضعیت: مشت بسته", "en": "Pose: closed fist" },
+    "text": { "fa": "در تصویر، وضعیت دست چه نام دارد؟", "en": "What is the name of the hand pose in the picture?" },
+    "media": { "img": "assets/images/poses/pose-fist.svg" },
+    "options": [
+      { "img": "assets/images/poses/pose-open.svg" },
+      { "img": "assets/images/poses/pose-point.svg" },
+      { "img": "assets/images/poses/pose-fist.svg" },
+      { "img": "assets/images/poses/pose-victory.svg" }
+    ],
+    "correctIndex": 2,
+    "help": {
+      "concept": { "fa": "مشت بسته یعنی همهٔ انگشتان خمیده و شست روی انگشتان.", "en": "Closed fist means all fingers curled with the thumb resting on them." },
+      "tip": { "fa": "در شمارش دستی، مشت بسته معادل «صفر» انگشت باز است.", "en": "In finger counting, the closed fist equals zero open fingers." },
+      "whatToLearn": { "fa": "باید مشت بسته را از تصویر و در عمل بشناسید و جلوی دوربین اجرا کنید.", "en": "Recognize the closed fist in images and perform it in front of the camera." }
+    }
+  },
+  {
+    "id": "q-s2-2",
+    "stageId": "s2",
+    "number": 2,
+    "lessonId": "l-p-open",
+    "topic": { "fa": "شمارش انگشتان", "en": "Counting fingers" },
+    "text": { "fa": "وضعیت «دست باز» چند انگشت کشیده (باز) دارد؟", "en": "How many extended fingers does the 'open hand' pose have?" },
+    "options": [
+      { "text": { "fa": "۳ انگشت", "en": "3 fingers" } },
+      { "text": { "fa": "۲ انگشت", "en": "2 fingers" } },
+      { "text": { "fa": "۵ انگشت", "en": "5 fingers" } },
+      { "text": { "fa": "۴ انگشت", "en": "4 fingers" } }
+    ],
+    "correctIndex": 2,
+    "help": {
+      "concept": { "fa": "دست باز یعنی هر پنج انگشت کشیده و کف دست رو به دوربین.", "en": "Open hand means all five fingers extended, palm facing the camera." },
+      "tip": { "fa": "تفاوت «دست باز» با «چهار انگشت» فقط در جای شست است.", "en": "The only difference between open hand and four fingers is the thumb." },
+      "whatToLearn": { "fa": "باید تعداد انگشتان باز را در هر وضعیت دقیق بشمارید.", "en": "Count the extended fingers precisely in each pose." }
+    }
+  },
+  {
+    "id": "q-s2-3",
+    "stageId": "s2",
+    "number": 3,
+    "lessonId": "l-p-victory",
+    "topic": { "fa": "شناخت وضعیت: دو انگشت", "en": "Pose: two fingers" },
+    "text": { "fa": "کدام انگشتان در وضعیت «دو انگشت» کشیده هستند؟", "en": "Which fingers are extended in the 'two fingers' pose?" },
+    "media": { "img": "assets/images/poses/pose-victory.svg" },
+    "options": [
+      { "text": { "fa": "اشاره و شست", "en": "Index and thumb" } },
+      { "text": { "fa": "اشاره و میانی", "en": "Index and middle" } },
+      { "text": { "fa": "میانی و حلقه", "en": "Middle and ring" } },
+      { "text": { "fa": "همهٔ انگشتان", "en": "All fingers" } }
+    ],
+    "correctIndex": 1,
+    "help": {
+      "concept": { "fa": "وضعیت دو انگشت = اشاره + میانی، شکل V.", "en": "Two-finger pose = index + middle, a V shape." },
+      "tip": { "fa": "سه انگشت دیگر بسته و شست روی آن‌ها قرار می‌گیرد.", "en": "The other three fingers stay closed with the thumb over them." },
+      "whatToLearn": { "fa": "باید ترکیب دقیق انگشتان باز در این وضعیت را بدانید.", "en": "Know exactly which fingers are open in this pose." }
+    }
+  },
+  {
+    "id": "q-s2-4",
+    "stageId": "s2",
+    "number": 4,
+    "lessonId": "l-p-point",
+    "topic": { "fa": "شناخت وضعیت: اشاره", "en": "Pose: pointing" },
+    "text": { "fa": "در تصویر، وضعیت دست چه نام دارد؟", "en": "What is the name of the hand pose in the picture?" },
+    "media": { "img": "assets/images/poses/pose-point.svg" },
+    "options": [
+      { "img": "assets/images/poses/pose-open.svg" },
+      { "img": "assets/images/poses/pose-victory.svg" },
+      { "img": "assets/images/poses/pose-point.svg" },
+      { "img": "assets/images/poses/pose-fist.svg" }
+    ],
+    "correctIndex": 2,
+    "help": {
+      "concept": { "fa": "وضعیت اشاره یعنی فقط انگشت اشاره کشیده است.", "en": "Pointing means only the index finger is extended." },
+      "tip": { "fa": "این وضعیت در زبان اشاره برای نشانه‌گذاری افراد و مکان‌ها استفاده می‌شود.", "en": "This pose indexes people, places and directions in sign language." },
+      "whatToLearn": { "fa": "باید وضعیت اشاره را بشناسید و بدانید بقیهٔ انگشتان باید بسته باشند.", "en": "Recognize the pointing pose and know the other fingers must stay closed." }
+    }
+  },
+  {
+    "id": "q-s2-5",
+    "stageId": "s2",
+    "number": 5,
+    "lessonId": "l-p-thumbsup",
+    "topic": { "fa": "شناخت وضعیت: شست بالا", "en": "Pose: thumbs up" },
+    "text": { "fa": "وضعیت «شست بالا» معمولاً چه مفهومی دارد؟", "en": "What does the 'thumbs up' pose usually mean?" },
+    "media": { "img": "assets/images/poses/pose-thumbsup.svg" },
+    "options": [
+      { "text": { "fa": "پسندیدن / عالی", "en": "Approval / great" } },
+      { "text": { "fa": "دعوت به سکوت", "en": "Asking for silence" } },
+      { "text": { "fa": "خداحافظی", "en": "Goodbye" } },
+      { "text": { "fa": "عدد صفر", "en": "The number zero" } }
+    ],
+    "correctIndex": 0,
+    "help": {
+      "concept": { "fa": "شست بالا در فرهنگ رایج، علامت پسندیدن و تأیید است.", "en": "Thumbs up commonly signals approval." },
+      "tip": { "fa": "برای تشخیص، شست باید واقعاً رو به بالا باشد نه افقی.", "en": "For recognition the thumb must clearly point up, not sideways." },
+      "whatToLearn": { "fa": "باید وضعیت شست بالا را بشناسید و جهت شست را در اجرا رعایت کنید.", "en": "Recognize the thumbs-up pose and keep the thumb direction upward when performing it." }
+    }
+  },
+  {
+    "id": "q-s2-6",
+    "stageId": "s2",
+    "number": 6,
+    "lessonId": "l-p-four",
+    "topic": { "fa": "تفکیک وضعیت‌ها", "en": "Distinguishing poses" },
+    "text": { "fa": "تفاوت «چهار انگشت» با «دست باز» در چیست؟", "en": "What is the difference between 'four fingers' and 'open hand'?" },
+    "options": [
+      { "text": { "fa": "در تعداد انگشتان کشیده.", "en": "In the number of extended fingers." } },
+      { "text": { "fa": "در جهت کف دست.", "en": "In the palm direction." } },
+      { "text": { "fa": "در جای شست؛ در چهار انگشت، شست داخل کف دست است.", "en": "In the thumb; in four fingers the thumb is tucked into the palm." } },
+      { "text": { "fa": "تفاوتی ندارند.", "en": "There is no difference." } }
+    ],
+    "correctIndex": 2,
+    "help": {
+      "concept": { "fa": "تنها تفاوت این دو وضعیت در جای شست است؛ در دست باز شست کشیده است.", "en": "The only difference is the thumb; it is extended in the open hand." },
+      "tip": { "fa": "دقت در جزئیات شکل دست، مهارت اصلی این مرحله است.", "en": "Paying attention to handshape details is the core skill of this stage." },
+      "whatToLearn": { "fa": "باید دو وضعیت را در عمل از هم تفکیک کنید و در دوربین تمرین کنید.", "en": "Distinguish the two poses in practice and exercise them in front of the camera." }
+    }
+  },
+
+  {
+    "id": "q-s3-1",
+    "stageId": "s3",
+    "number": 1,
+    "lessonId": "l-s3-2",
+    "topic": { "fa": "کاربرد الفبای دستی", "en": "Manual alphabet usage" },
+    "text": { "fa": "الفبای دستی بیشتر برای چه کاری استفاده می‌شود؟", "en": "What is the manual alphabet mainly used for?" },
+    "options": [
+      { "text": { "fa": "جایگزین کامل همهٔ نشانه‌ها.", "en": "A full replacement for all signs." } },
+      { "text": { "fa": "املای اسم‌ها و واژه‌هایی که نشانهٔ ثابت ندارند.", "en": "Spelling names and words without a fixed sign." } },
+      { "text": { "fa": "فقط شمارش اعداد.", "en": "Only counting numbers." } },
+      { "text": { "fa": "نوشتن روی کاغذ.", "en": "Writing on paper." } }
+    ],
+    "correctIndex": 1,
+    "help": {
+      "concept": { "fa": "الفبای دستی برای هجی‌کردن واژه‌های بدون نشانهٔ ثابت است.", "en": "The manual alphabet spells words that have no fixed sign." },
+      "tip": { "fa": "هجی کردن جایگزین یادگیری نشانه‌های اصلی نمی‌شود.", "en": "Spelling does not replace learning core signs." },
+      "whatToLearn": { "fa": "باید جایگاه درست الفبای دستی در ارتباط را بدانید.", "en": "Understand the correct role of the manual alphabet in communication." }
+    }
+  },
+  {
+    "id": "q-s3-2",
+    "stageId": "s3",
+    "number": 2,
+    "lessonId": "l-s3-1",
+    "topic": { "fa": "پیشینهٔ اشاره‌نویسی", "en": "History of the manual alphabet" },
+    "text": { "fa": "الفبای دستی فارسی (اشاره‌نویسی) بر پایهٔ کار کدام چهره ساخته شده است؟", "en": "Whose work is the Persian manual alphabet (Eshareh-nevisi) based on?" },
+    "options": [
+      { "text": { "fa": "جبار باغچه‌بان، بنیان‌گذار آموزش ناشنوایان ایران.", "en": "Jabbar Baghcheban, pioneer of Deaf education in Iran." } },
+      { "text": { "fa": "یک زبان‌شناس فرانسوی قرن هجدهم.", "en": "A French linguist of the 18th century." } },
+      { "text": { "fa": "وزارت آموزش‌وپرورش در دههٔ ۱۳۹۰.", "en": "The Ministry of Education in the 2010s." } },
+      { "text": { "fa": "ناشناخته است و کسی آن را نساخته است.", "en": "Unknown; nobody invented it." } }
+    ],
+    "correctIndex": 0,
+    "help": {
+      "concept": { "fa": "اشاره‌نویسی فارسی اثر جبار باغچه‌بان است.", "en": "The Persian cued alphabet is the work of Jabbar Baghcheban." },
+      "tip": { "fa": "باغچه‌بان اولین آموزشگاه کودکان ناشنوای ایران را هم بنیان گذاشت.", "en": "Baghcheban also founded Iran's first school for Deaf children." },
+      "whatToLearn": { "fa": "باید بدانید الفبای دستی فارسی پیشینهٔ مشخص و ابداع‌کنندهٔ شناخته‌شده دارد.", "en": "Know that the Persian manual alphabet has a known inventor and history." }
+    }
+  },
+  {
+    "id": "q-s3-3",
+    "stageId": "s3",
+    "number": 3,
+    "lessonId": "l-s3-2",
+    "topic": { "fa": "محدودهٔ کاربرد", "en": "Scope of use" },
+    "text": { "fa": "آیا الفبای دستی جایگزین کامل واژه‌های زبان اشاره می‌شود؟", "en": "Does the manual alphabet fully replace sign vocabulary?" },
+    "options": [
+      { "text": { "fa": "بله، همه‌چیز با آن هجی می‌شود.", "en": "Yes, everything is spelled with it." } },
+      { "text": { "fa": "خیر؛ نشانه‌های ثابت، پایهٔ اصلی ارتباط‌اند و هجی برای موارد خاص است.", "en": "No; fixed signs are the core, spelling is for special cases." } },
+      { "text": { "fa": "فقط در مدرسه استفاده می‌شود.", "en": "It is used only at school." } },
+      { "text": { "fa": "فقط برای کودکان کاربرد دارد.", "en": "It applies only to children." } }
+    ],
+    "correctIndex": 1,
+    "help": {
+      "concept": { "fa": "ستون اصلی زبان اشاره، نشانه‌های ثابت است؛ الفبای دستی مکمل است.", "en": "Fixed signs are the backbone; the manual alphabet is a complement." },
+      "tip": { "fa": "هجی طولانی در گفتگو کند است؛ اولویت با نشانه‌ها است.", "en": "Long spelling is slow in conversation; signs come first." },
+      "whatToLearn": { "fa": "باید مرز کاربرد هجی و نشانهٔ ثابت را بشناسید.", "en": "Know the boundary between spelling and fixed signs." }
+    }
+  },
+  {
+    "id": "q-s3-4",
+    "stageId": "s3",
+    "number": 4,
+    "lessonId": "l-s3-3",
+    "topic": { "fa": "منبع معتبر یادگیری", "en": "Reliable learning source" },
+    "text": { "fa": "بهترین راه یادگیری درست شکل دستِ حروف الفبای دستی چیست؟", "en": "What is the best way to learn the correct letter handshapes?" },
+    "options": [
+      { "text": { "fa": "حدس زدن بر اساس فیلم‌های خارجی.", "en": "Guessing from foreign videos." } },
+      { "text": { "fa": "ساختن شکل‌های دلخواه و آموزش به دیگران.", "en": "Inventing shapes and teaching others." } },
+      { "text": { "fa": "منابع مرجع و تمرین زیر نظر مربی یا کارشناسان جامعهٔ ناشنوا.", "en": "Reference materials and practice under instructors / Deaf community experts." } },
+      { "text": { "fa": "لازم نیست دقیق یاد گرفت؛ هر شکلی قابل قبول است.", "en": "Precision does not matter; any shape is acceptable." } }
+    ],
+    "correctIndex": 2,
+    "help": {
+      "concept": { "fa": "شکل دستِ حروف، قراردادی و دقیق است؛ منبع معتبر الزامی است.", "en": "Letter handshapes are precise conventions; reliable sources are mandatory." },
+      "tip": { "fa": "این برنامه تا فراهم‌شدن محتوای کارشناس‌تأییدشده، محتوای ساختگی برای حروف ارائه نمی‌دهد.", "en": "This app provides no fabricated letter content until expert-approved material exists." },
+      "whatToLearn": { "fa": "باید اهمیت منبع معتبر و بازبینی کارشناسان ناشنوا را درک کنید.", "en": "Understand the importance of reliable sources and expert review by the Deaf community." }
+    }
+  },
+
+  {
+    "id": "q-s4-1",
+    "stageId": "s4",
+    "number": 1,
+    "lessonId": "l-s4-1",
+    "topic": { "fa": "قرارگیری دست", "en": "Hand placement" },
+    "text": { "fa": "برای بهترین نتیجهٔ تشخیص، دست باید کجا باشد؟", "en": "Where should the hand be for the best recognition?" },
+    "options": [
+      { "text": { "fa": "خیلی نزدیک لنز تا کل تصویر پر شود.", "en": "Very close to the lens, filling the frame." } },
+      { "text": { "fa": "داخل کادر و نزدیک مرکز تصویر.", "en": "Inside the frame, near the center." } },
+      { "text": { "fa": "گوشهٔ تصویر تا مزاحم نباشد.", "en": "In a corner, out of the way." } },
+      { "text": { "fa": "بیرون از کادر، فقط نزدیک لبه.", "en": "Outside the frame, near the edge." } }
+    ],
+    "correctIndex": 1,
+    "help": {
+      "concept": { "fa": "تشخیص روی تصویر مرکزی و کامل دست بهترین دقت را دارد.", "en": "Recognition works best on a complete, centered hand." },
+      "tip": { "fa": "اگر بخشی از انگشتان بیرون کادر باشد، طبقه‌بندی دقیق نمی‌شود.", "en": "If part of the fingers is out of the frame, classification gets unreliable." },
+      "whatToLearn": { "fa": "باید دست را داخل کادر و نزدیک مرکز قرار دهید.", "en": "Keep the hand inside the frame near its center." }
+    }
+  },
+  {
+    "id": "q-s4-2",
+    "stageId": "s4",
+    "number": 2,
+    "lessonId": "l-s4-2",
+    "topic": { "fa": "شرایط نور", "en": "Lighting conditions" },
+    "text": { "fa": "کدام شرایط نور برای تشخیص مناسب است؟", "en": "Which lighting is suitable for recognition?" },
+    "options": [
+      { "text": { "fa": "نور یکنواخت و کافی با پس‌زمینهٔ ساده.", "en": "Even, sufficient light with a plain background." } },
+      { "text": { "fa": "تاریکی مطلق.", "en": "Complete darkness." } },
+      { "text": { "fa": "نور مستقیم چراغ روی لنز.", "en": "A lamp shining directly into the lens." } },
+      { "text": { "fa": "نور نوع تشخیص را تغییر می‌دهد و اهمیتی ندارد.", "en": "Lighting does not matter at all." } }
+    ],
+    "correctIndex": 0,
+    "help": {
+      "concept": { "fa": "کیفیت تصویر، کیفیت تشخیص را تعیین می‌کند.", "en": "Image quality determines recognition quality." },
+      "tip": { "fa": "پشت‌به‌نور نایستید؛ دست تاریک می‌شود.", "en": "Do not stand backlit; the hand goes dark." },
+      "whatToLearn": { "fa": "باید محیط نور مناسب را برای تمرین آماده کنید.", "en": "Prepare a well-lit environment for practice." }
+    }
+  },
+  {
+    "id": "q-s4-3",
+    "stageId": "s4",
+    "number": 3,
+    "lessonId": "l-s4-2",
+    "topic": { "fa": "فاصلهٔ مناسب", "en": "Proper distance" },
+    "text": { "fa": "فاصلهٔ تقریبی مناسب دست تا دوربین چقدر است؟", "en": "What is the approximate proper hand-to-camera distance?" },
+    "options": [
+      { "text": { "fa": "حدود ۳۰ تا ۶۰ سانتی‌متر.", "en": "About 30–60 cm." } },
+      { "text": { "fa": "بیشتر از سه متر.", "en": "More than three meters." } },
+      { "text": { "fa": "چسبیده به لنز.", "en": "Touching the lens." } },
+      { "text": { "fa": "فاصله اهمیتی ندارد.", "en": "Distance does not matter." } }
+    ],
+    "correctIndex": 0,
+    "help": {
+      "concept": { "fa": "فاصلهٔ متوسط، کل دست را با جزئیات کافی در کادر می‌گیرد.", "en": "A medium distance captures the whole hand with enough detail." },
+      "tip": { "fa": "اگر دست خیلی بزرگ یا خیلی کوچک در کادر است، فاصله را تنظیم کنید.", "en": "If the hand looks too big or too small, adjust the distance." },
+      "whatToLearn": { "fa": "باید فاصلهٔ راحت و مؤثر برای اجرای وضعیت‌ها را بیابید.", "en": "Find a comfortable, effective distance for performing poses." }
+    }
+  },
+  {
+    "id": "q-s4-4",
+    "stageId": "s4",
+    "number": 4,
+    "lessonId": "l-s4-2",
+    "topic": { "fa": "تفسیر پیام‌های برنامه", "en": "Reading app messages" },
+    "text": { "fa": "اگر برنامه بنویسد «دست دیده شد اما وضعیت مشخص نیست» یعنی چه؟", "en": "What does 'hand seen, but pose unclear' mean?" },
+    "options": [
+      { "text": { "fa": "برنامه یک حرکت را حدس زده است.", "en": "The app has guessed a gesture." } },
+      { "text": { "fa": "خطای سیستم است و همیشه این پیام می‌آید.", "en": "A system error; this always happens." } },
+      { "text": { "fa": "دست در تصویر هست ولی با اطمینان کافی به هیچ وضعیتی نگشته؛ باید قرارگیری یا نور را اصلاح کنید.", "en": "The hand is visible but no pose matched confidently; fix placement or lighting." } },
+      { "text": { "fa": "یعنی باید اپ را دوباره نصب کنید.", "en": "It means you must reinstall the app." } }
+    ],
+    "correctIndex": 2,
+    "help": {
+      "concept": { "fa": "برنامه فقط با اطمینان کافی برچسب می‌دهد؛ در غیر این صورت صادقانه نامطمئن بودن را می‌گوید.", "en": "The app labels only with enough confidence; otherwise it honestly reports uncertainty." },
+      "tip": { "fa": "این رفتار عمدی است تا هیچ نتیجهٔ ساختگی نمایش داده نشود.", "en": "This behavior is intentional so no fake output is ever shown." },
+      "whatToLearn": { "fa": "باید پیام نامطمئن را درست تفسیر و شرایط تصویر را اصلاح کنید.", "en": "Interpret the uncertainty message correctly and improve the image conditions." }
+    }
+  },
+  {
+    "id": "q-s4-5",
+    "stageId": "s4",
+    "number": 5,
+    "lessonId": "l-s4-3",
+    "topic": { "fa": "ذخیرهٔ نتایج", "en": "Saving results" },
+    "text": { "fa": "نتیجهٔ تشخیص‌های پایدار کجا ثبت می‌شود؟", "en": "Where are stable detection results stored?" },
+    "options": [
+      { "text": { "fa": "هیچ‌جا؛ همه‌چیز با بستن صفحه پاک می‌شود.", "en": "Nowhere; everything is lost on page close." } },
+      { "text": { "fa": "در تاریخچهٔ همان حساب کاربری (ذخیره‌سازی محلی).", "en": "In the account's history (local storage)." } },
+      { "text": { "fa": "در حافظهٔ دوربین گوشی.", "en": "In the phone camera's memory." } },
+      { "text": { "fa": "فقط روی سرور برنامه.", "en": "Only on the app's server." } }
+    ],
+    "correctIndex": 1,
+    "help": {
+      "concept": { "fa": "تشخیص‌ها با شناسهٔ حساب کاربر در IndexedDB دستگاه ذخیره می‌شوند.", "en": "Detections are stored in the device's IndexedDB bound to the user's account." },
+      "tip": { "fa": "در بخش تاریخچه می‌توانید رکوردها را حذف کنید یا کل بخش را پاک کنید.", "en": "In History you can delete records or clear the whole section." },
+      "whatToLearn": { "fa": "باید بدانید داده‌ها کجا ذخیره می‌شوند و چگونه مدیریت می‌شوند.", "en": "Know where data is stored and how to manage it." }
+    }
+  }
+]

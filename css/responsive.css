@@ -1,0 +1,50 @@
+/* ============================================================
+   SignBridge – responsive.css
+   Mobile-first breakpoints; bottom nav vs desktop nav.
+   ============================================================ */
+
+/* Desktop nav hidden on small screens */
+.nav-desktop { display: none; }
+
+@media (min-width: 900px) {
+  .bottom-nav { display: none; }
+  .nav-desktop { display: flex; }
+  .app-main { padding-bottom: 40px; }
+  .clay-toast-wrap { bottom: 28px; }
+}
+
+/* Small phones */
+@media (max-width: 480px) {
+  :root { --radius-xl: 24px; --radius-lg: 20px; }
+  .otp-inputs input { width: 46px; height: 54px; font-size: 1.3rem; }
+  .home-hero__ring { margin-inline-start: 0; }
+  .q-item { flex-wrap: wrap; }
+  .q-help-btn { margin-inline-start: auto; }
+}
+
+/* Tablet tweak */
+@media (min-width: 640px) {
+  .app-main { padding-top: 26px; }
+}
+
+/* Touch devices: keep hover subtle */
+@media (hover: none) {
+  .clay-card--click:hover { transform: none; }
+  .clay-btn:hover { transform: none; filter: none; }
+  .quiz-opt:hover { transform: none; }
+}
+
+/* Reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Print */
+@media print {
+  .bottom-nav, .nav-desktop, .app-header, .clay-toast-wrap { display: none !important; }
+  body { background: #fff; }
+}

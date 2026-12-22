@@ -1,0 +1,13 @@
+{
+  "appId": "ir.signbridge.app",
+  "appName": "SignBridge",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  },
+  "android": {
+    "allowMixedContent": false,
+    "captureInput": true,
+    "webContentsDebuggingEnabled": false
+  }
+}

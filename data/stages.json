@@ -1,0 +1,26 @@
+[
+  {
+    "id": "s1",
+    "order": 1,
+    "title": { "fa": "آشنایی با زبان اشاره", "en": "Introduction to Sign Language" },
+    "questionCount": 6
+  },
+  {
+    "id": "s2",
+    "order": 2,
+    "title": { "fa": "حرکات پایهٔ دست", "en": "Basic Hand Poses" },
+    "questionCount": 6
+  },
+  {
+    "id": "s3",
+    "order": 3,
+    "title": { "fa": "الفبای دستی (اشاره‌نویسی)", "en": "Manual Alphabet" },
+    "questionCount": 4
+  },
+  {
+    "id": "s4",
+    "order": 4,
+    "title": { "fa": "کار با تشخیص هوشمند", "en": "Using Smart Recognition" },
+    "questionCount": 5
+  }
+]
